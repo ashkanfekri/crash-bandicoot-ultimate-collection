@@ -9,8 +9,6 @@
 
 <p align="center">
   <a href="https://ashkanfekri.github.io/crash-bandicoot-ultimate-collection/"><strong>Play in your browser</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/ashkanfekri/crash-bandicoot-ultimate-collection/raw/refs/heads/main/index.html">Download for offline play</a>
 </p>
 
 ## Choose your adventure
@@ -25,8 +23,6 @@ On phones and tablets, use the on-screen controls. On a keyboard, press **Esc** 
 
 - **Adventure** — Move with the arrow keys or WASD. Press Space to jump, tap it again to double jump, and press X to spin.
 - **Racing** — Hold ↑ to accelerate, steer with ← and →, hold Space to drift, and press X to use an item.
-
-For offline play, download the standalone `index.html` file and open it in your browser. The game includes its artwork, music, and sound effects.
 
 ---
 
