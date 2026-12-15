@@ -1,4 +1,4 @@
-[![Play Crash Bandicoot: Ultimate Collection — Crash and Aku Aku on a tropical island](assets/ultimate-collection.jpg)](https://crash-bandicoot-uc.ashkanfekri.workers.dev/)
+[![Play Crash Bandicoot: Ultimate Collection — Crash and Aku Aku on a tropical island](assets/ultimate-collection.jpg)](https://ashkanfekri.github.io/crash-bandicoot-ultimate-collection/)
 
 <h1 align="center">Crash Bandicoot: Ultimate Collection</h1>
 
@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://crash-bandicoot-uc.ashkanfekri.workers.dev/"><strong>Play in your browser</strong></a>
+  <a href="https://ashkanfekri.github.io/crash-bandicoot-ultimate-collection/"><strong>Play in your browser</strong></a>
 </p>
 
 ## Choose your adventure
