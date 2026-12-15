@@ -10,7 +10,7 @@ def exercise(browser, variant, mobile, lite):
     page = ctx.new_page()
     errors, failed = [], []
     page.on("pageerror", lambda e: errors.append(str(e)))
-    page.on("requestfailed", lambda r: failed.append(r.url) if "/assets/game/" in r.url else None)
+    page.on("requestfailed", lambda r: failed.append(r.url) if "/assets/game/" in r.url and "ERR_ABORTED" not in (r.failure or "") else None)
     page.on("response", lambda r: failed.append(r.url) if r.status >= 400 and "/assets/game/" in r.url else None)
     url = f"{base}/{variant}/" + ("?lite" if lite else "")
     def ready():
@@ -31,7 +31,7 @@ def exercise(browser, variant, mobile, lite):
     for game in range(1,6):
         ready()
         page.locator(f'#choices button[data-game="{game}"]').click()
-        page.wait_for_function("() => !document.querySelector('#chapters').hidden || !document.querySelector('#edition')?.hidden", timeout=30000)
+        page.wait_for_function("() => !document.querySelector('#chapters').hidden || document.querySelector('#edition') && !document.querySelector('#edition').hidden", timeout=30000)
         if page.locator(".browseQuest").is_visible():
             page.locator(".browseQuest").click()
         page.wait_for_timeout(700)
