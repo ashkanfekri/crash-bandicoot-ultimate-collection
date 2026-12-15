@@ -1,4 +1,4 @@
-[![Play Crash Bandicoot: Ultimate Collection — Crash and Aku Aku on a tropical island](assets/ultimate-collection.jpg)](https://ashkanfekri.github.io/crash-bandicoot-ultimate-collection/)
+[![Play Crash Bandicoot: Ultimate Collection — Crash and Aku Aku on a tropical island](assets/ultimate-collection.jpg)](https://bandicoot-ultimate-collection.steelyhamster256.chatgpt.site)
 
 <h1 align="center">Crash Bandicoot: Ultimate Collection</h1>
 
@@ -8,14 +8,14 @@
 </p>
 
 <p align="center">
-  <a href="https://ashkanfekri.github.io/crash-bandicoot-ultimate-collection/"><strong>Play in your browser</strong></a>
+  <a href="https://bandicoot-ultimate-collection.steelyhamster256.chatgpt.site"><strong>Play in your browser</strong></a>
 </p>
 
 ## Choose your adventure
 
 Play as **Crash or Coco** across 120 episodes. Outrun boulders, ride Polar across the ice, and switch between Sun and Moon to cross shifting platforms. Look for the glowing question mark halfway through each episode. Break every crate in the bonus stage to earn a white diamond.
 
-Prefer the track? Pick one of **33 drivers** and race on **30 kart circuits**. Drift through corners, collect power-ups, and drop TNT to hold the lead.
+Prefer the track? Search by name or filter by team to choose from **62 racing entries** and race on **30 kart circuits**. Drift through corners, collect power-ups, and drop TNT to hold the lead.
 
 ## How to play
 
