@@ -1,0 +1,54 @@
+name: Validate game asset optimization
+on:
+  push:
+    branches: ['performance/asset-loading']
+    paths: ['.github/workflows/validate-performance.yml', 'tools/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prepare untouched baseline and optimized candidate
+        run: |
+          mkdir -p /tmp/game-preview/original
+          git show e8fcdf7f28e1c61ef1fce6fe3727a88f382dba33:index.html > /tmp/game-preview/original/index.html
+          cp -r assets README.md .nojekyll /tmp/game-preview/original/
+          rm -rf /tmp/game-preview/original/assets/game
+          python tools/extract_assets.py /tmp/game-preview/original /tmp/game-preview/optimized
+      - name: Install browser test dependencies
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Test baseline and candidate on desktop and mobile
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 --directory /tmp/game-preview > /tmp/game-preview/server.log 2>&1 &
+          python tools/test_game.py http://127.0.0.1:8765 /tmp/game-preview/browser-report.json
+      - name: Save reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: performance-validation
+          path: |
+            /tmp/game-preview/optimized/optimization-report.json
+            /tmp/game-preview/browser-report.json
+            /tmp/game-preview/server.log
+      - name: Stage tested candidate on performance branch only
+        if: github.ref == 'refs/heads/performance/asset-loading'
+        run: |
+          cp /tmp/game-preview/optimized/index.html index.html
+          cp -r /tmp/game-preview/optimized/assets/game assets/
+          cp /tmp/game-preview/optimized/optimization-report.json optimization-report.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html assets/game optimization-report.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Extract original game assets losslessly after validation'
+            git push origin HEAD:performance/asset-loading
+          fi
