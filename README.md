@@ -13,16 +13,18 @@
 
 ## Choose your adventure
 
-Play as **Crash or Coco** across 120 episodes. Outrun boulders, ride Polar across the ice, and switch between Sun and Moon to cross shifting platforms. Look for the glowing question mark halfway through each episode. Break every crate in the bonus stage to earn a white diamond.
+Play as **Crash or Coco** through **142 episodes** across four adventures. Outrun boulders, ride Polar across the ice, beat the clock and switch between Sun and Moon to cross shifting platforms.
 
-Prefer the track? Search by name or filter by team to choose from **62 racing entries** and race on **30 kart circuits**. Drift through corners, collect power-ups, and drop TNT to hold the lead.
+Each episode has two White Gems. Find the halfway question mark, clear the bonus challenge and touch the **Hidden Gem**. Break every required crate on the trail and in the bonus to reveal the **All Crates Gem** at the exit. Your browser stores the two awards separately.
+
+In **Crash Team Racing**, choose from **62 drivers** and race on **39 circuits**. Chain drift boosts, dodge oil slicks and drop TNT behind your kart. The final nine circuits make up the Masters Cup.
 
 ## How to play
 
-On phones and tablets, use the on-screen controls. On a keyboard, press **Esc** to pause in either mode.
+Use the on-screen controls on phones and tablets. On a keyboard, press **Esc** to pause and **H** to see the controls for your current mode.
 
-- **Adventure** — Move with the arrow keys or WASD. Press Space to jump, tap it again to double jump, and press X to spin.
-- **Racing** — Hold ↑ to accelerate, steer with ← and →, hold Space to drift, and press X to use an item.
+- **Adventure** — Move with the arrow keys or WASD, jump with Space and spin with X. In adventures 2–4, use C to crouch, slide or slam. On the main trails in adventures 3 and 4, tap Space again to double jump.
+- **Racing** — Hold ↑ to accelerate, steer with ← and →, hold Space to drift and press X to use an item.
 
 ---
 
