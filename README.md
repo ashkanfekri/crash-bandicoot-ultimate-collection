@@ -15,9 +15,13 @@
 
 Play as **Crash or Coco** through **142 episodes** across four adventures. Outrun boulders, ride Polar across the ice, beat the clock and switch between Sun and Moon to cross shifting platforms.
 
+Each episode now has **two main missions**. In Mango Falls, climb moving platforms and steer through a wake race. In Parrot Pass, outrun falling rock and jump off collapsing ledges. Watch for a short control tip when each mission starts.
+
 Each episode has two White Gems. Find the halfway question mark, clear the bonus challenge and touch the **Hidden Gem**. Break every required crate on the trail and in the bonus to reveal the **All Crates Gem** at the exit. Your browser stores the two awards separately.
 
-In **Crash Team Racing**, choose from **62 drivers** and race on **39 circuits**. Chain drift boosts, dodge oil slicks and drop TNT behind your kart. The final nine circuits make up the Masters Cup.
+Pause on the main trail and open **Bonus practice** to try the Hidden Gem and Star routes. Return to the trail to earn their rewards.
+
+In **Crash Team Racing**, choose from **62 drivers** and race on **39 circuits**. Chain drift boosts, dodge oil slicks and drop TNT behind your kart. Watch for crossing carts, ice and vents. Drift through purple gates, use turbo at gold gates and collect shields at green gates. The final nine circuits make up the Masters Cup.
 
 ## How to play
 
